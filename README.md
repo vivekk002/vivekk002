@@ -6,7 +6,7 @@
 
 📍 Gurugram, India *(Open to Relocate & Remote)* &nbsp;|&nbsp; ⚡ **Immediate Joiner (< 7 days notice)**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-vivekkumar.space-111111?style=flat-square&logo=vercel&logoColor=white)](https://vivekkumar.space)
+[![Portfolio](https://img.shields.io/badge/Portfolio-vivekkumar.space-111111?style=flat-square&logo=vercel&logoColor=white)](https://www.vivekkumar.space)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vivek1107-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivek1107/)
 [![Email](https://img.shields.io/badge/Email-vivekkumar.akvk%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vivekkumar.akvk@gmail.com)
 
